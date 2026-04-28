@@ -13,6 +13,6 @@ Pillow
 pre-commit
 pytest
 Sphinx
-sphinx-gallery>=0.8
+sphinx-gallery>=0.19.0
 sphinxcontrib-svg2pdfconverter
 sympy
